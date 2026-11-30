@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment Secrets
+.env
+
+# Raw Datasets & Large Binaries
+ml_pipeline/data/*.csv
+ml_pipeline/data/*.pcap
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+
+# OS files
+.DS_Store
+Thumbs.db
